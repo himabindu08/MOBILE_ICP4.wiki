@@ -1,4 +1,4 @@
-### Design an Android application with the following functionality:-
+### Design an Android application with the following functionalities:-
 ### 1.Display current location
 ### 2.Take a photo
 ### 3.Record voice
